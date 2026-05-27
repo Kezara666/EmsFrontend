@@ -1,54 +1,57 @@
-# Employee Management Application - Frontend
+# Employee Management System — Frontend
 
-This project is an Angular 18 application designed for managing employee data. It interacts with a backend API to perform CRUD (Create, Read, Update, Delete) operations on Employee entities.
+Angular 18 web application for managing employee records, paired with the [EMPMSAPI](https://github.com/Kezara666/EMPMSAPI) backend.
+
+## Overview
+
+Responsive admin UI for listing, adding, editing, and deleting employees. Consumes the .NET Web API and provides a clean management dashboard.
 
 ## Features
 
-- Display a list of employees
-- Add new employees
-- Edit existing employee information
-- Delete employees
-- Responsive design using Angular Material or Bootstrap (if integrated)
+- Employee list view
+- Add / edit / delete employees
+- REST API integration
+- Responsive layout
 
-  ![Screenshot 2024-10-18 182132](https://github.com/user-attachments/assets/963d425d-2ff6-4b92-a28a-3cd2b8777f46)
-![Screenshot 2024-10-18 182215](https://github.com/user-attachments/assets/b9cb2668-0265-4853-83e1-6471aae76ad2)
+## Tech Stack
 
+- **Angular 18**
+- **TypeScript 5.5**
+- **RxJS 7**
 
-## Prerequisites
+## Getting Started
 
-Before running this application, ensure you have the following installed:
+### Prerequisites
 
-- [Node.js](https://nodejs.org/) (LTS version recommended)
-- [Angular CLI](https://angular.io/cli) globally installed. You can install it via npm:
+- Node.js 18+
+- Angular CLI 18+
+- [EMPMSAPI](https://github.com/Kezara666/EMPMSAPI) backend running
+
+### Install & run
 
 ```bash
-npm install -g @angular/cli
+npm install
+ng serve
 ```
 
-# EmsFrontend
+Open [http://localhost:4200](http://localhost:4200).
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.9.
+### Build
 
-## Development server
+```bash
+ng build
+```
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Screenshots
 
-## Code scaffolding
+![Employee list](https://github.com/user-attachments/assets/963d425d-2ff6-4b92-a28a-3cd2b8777f46)
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+![Employee form](https://github.com/user-attachments/assets/b9cb2668-0265-4853-83e1-6471aae76ad2)
 
-## Build
+## Related
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Backend API: [EMPMSAPI](https://github.com/Kezara666/EMPMSAPI)
 
-## Running unit tests
+## Author
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Kezara Lakshan — [GitHub](https://github.com/Kezara666)
